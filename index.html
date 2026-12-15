@@ -2,22 +2,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no">
-  <title>PROXY SERVER · CYBER</title>
+  <title>G O L D I B H A I Y A · PROXY SERVER</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #030711;
-      --surface: #0a1224;
-      --glass: rgba(10, 18, 36, 0.72);
-      --line: rgba(0, 255, 198, 0.14);
-      --neon: #00ffc6;
-      --neon-dim: #00cc9e;
-      --pink: #ff2d78;
-      --cyan: #00d4ff;
-      --yellow: #ffd600;
-      --text: #d8f5ec;
-      --muted: #6b8a99;
+      --bg: #100d03;
+      --surface: #211805;
+      --glass: rgba(34, 25, 5, 0.78);
+      --line: rgba(255, 196, 0, 0.22);
+      --neon: #ffd000;
+      --neon-dim: #e6a900;
+      --pink: #ff9f1c;
+      --cyan: #ffe066;
+      --yellow: #ffdf00;
+      --text: #fff4c2;
+      --muted: #b5a36b;
       --font: 'Space Grotesk', sans-serif;
       --mono: 'Share Tech Mono', monospace;
     }
@@ -971,6 +971,261 @@
     @media (min-width: 768px) {
       .scroll-hint { display: none; }
     }
+
+    /* ===== YELLOW / GOLD GRADIENT THEME ===== */
+    body {
+      background:
+        radial-gradient(ellipse at 12% 0%, rgba(255, 196, 0, .15), transparent 42%),
+        radial-gradient(ellipse at 90% 18%, rgba(255, 145, 0, .10), transparent 40%),
+        linear-gradient(160deg, #100d03 0%, #171104 48%, #090802 100%);
+      color: #fff4c2;
+    }
+    body::before {
+      background:
+        radial-gradient(ellipse 700px 500px at 15% 0%, rgba(255, 208, 0, .13), transparent 60%),
+        radial-gradient(ellipse 600px 400px at 90% 20%, rgba(255, 153, 0, .09), transparent 60%),
+        radial-gradient(ellipse 500px 500px at 50% 100%, rgba(255, 224, 102, .07), transparent 60%);
+    }
+    .cyber-grid {
+      background-image:
+        linear-gradient(rgba(255, 208, 0, .09) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 208, 0, .09) 1px, transparent 1px);
+    }
+    header {
+      background: rgba(16, 13, 3, .88);
+      border-bottom-color: rgba(255, 208, 0, .25);
+    }
+    .brand-text h1 {
+      color: #fff2b0;
+      letter-spacing: .08em;
+      text-shadow: 0 0 18px rgba(255, 196, 0, .22);
+    }
+    .brand-text h1 span, .brand-bracket, .sec-head .bracket {
+      color: #ffd000;
+      text-shadow: 0 0 12px rgba(255, 196, 0, .55);
+    }
+    .live-tag {
+      color: #ffe066;
+      border-color: rgba(255, 208, 0, .4);
+      background: rgba(255, 208, 0, .08);
+    }
+    .live-tag .dot, .dl-stat .pulse, .chat-title .dot, .chat-count .dot {
+      background: #ffd000;
+      box-shadow: 0 0 10px #ffd000;
+    }
+    .sec-head .idx { color: #ffad33; }
+    .video-frame {
+      border-color: rgba(255, 208, 0, .42);
+      box-shadow: 0 0 0 1px rgba(255, 208, 0, .08), 0 0 38px rgba(255, 174, 0, .12), 0 20px 60px rgba(0,0,0,.62);
+    }
+    .video-frame::before, .video-frame::after {
+      border-color: #ffd000;
+      box-shadow: 0 0 12px rgba(255, 208, 0, .5);
+    }
+    .dl-title { color: #fff4c2; text-shadow: 0 0 24px rgba(255, 196, 0, .22); }
+    .dl-title .hl, .dl-stat strong { color: #ffd000; text-shadow: 0 0 14px rgba(255, 196, 0, .5); }
+    .dl-stat {
+      border-color: rgba(255, 208, 0, .28);
+      background: rgba(255, 208, 0, .07);
+    }
+    .dl-btn {
+      color: #241700;
+      background: linear-gradient(115deg, #fff176 0%, #ffd000 42%, #ff9f00 100%);
+      border: 1px solid rgba(255, 242, 170, .9);
+      box-shadow: 0 0 28px rgba(255, 190, 0, .38), 0 9px 26px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.6);
+      text-shadow: 0 1px 0 rgba(255,255,255,.24);
+    }
+    .dl-btn:hover {
+      box-shadow: 0 0 44px rgba(255, 190, 0, .58), 0 12px 32px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.7);
+    }
+    .offer-card, .live-chat {
+      background: linear-gradient(145deg, rgba(43, 32, 7, .88), rgba(20, 16, 5, .9));
+      border-color: rgba(255, 196, 0, .24);
+    }
+    .offer-card::before {
+      background: linear-gradient(90deg, #fff176, #ffd000, #ff9100);
+      box-shadow: 0 0 16px rgba(255, 196, 0, .5);
+    }
+    .app-icon {
+      border-color: rgba(255, 208, 0, .65);
+      box-shadow: 0 0 20px rgba(255, 190, 0, .25), 0 0 40px rgba(255, 190, 0, .1);
+    }
+    .tag-hot {
+      background: rgba(255, 145, 0, .12);
+      color: #ffb347;
+      border-color: rgba(255, 159, 28, .4);
+    }
+    .tag-pro {
+      background: rgba(255, 208, 0, .1);
+      color: #ffdf4d;
+      border-color: rgba(255, 208, 0, .38);
+    }
+    .rating .stars { color: #ffdf00; text-shadow: 0 0 10px rgba(255, 214, 0, .5); }
+    .chip {
+      background: rgba(255, 208, 0, .045);
+      border-color: rgba(255, 196, 0, .2);
+    }
+    .chip:hover {
+      background: rgba(255, 208, 0, .09);
+      border-color: rgba(255, 196, 0, .42);
+    }
+    .chip strong, .comment-name {
+      color: #ffd000;
+      text-shadow: 0 0 9px rgba(255, 196, 0, .28);
+    }
+    .trust-row { border-top-color: rgba(255, 196, 0, .22); }
+    .trust-item svg { fill: #ffd000; filter: drop-shadow(0 0 6px rgba(255, 196, 0, .4)); }
+    .chat-count {
+      color: #ffd000;
+      border-color: rgba(255, 196, 0, .25);
+      background: rgba(255, 208, 0, .05);
+    }
+    .comments-scroll { scrollbar-color: #d9a900 transparent; }
+    .comments-scroll::-webkit-scrollbar-thumb { background: #d9a900; }
+    .comment-avatar {
+      color: #241700;
+      background: linear-gradient(135deg, #fff176, #ffb300);
+    }
+    .comment-vip {
+      border-color: rgba(255, 208, 0, .4);
+      color: #ffd000;
+    }
+    footer { border-top-color: rgba(255, 196, 0, .2); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+
+
+    /* ===== CALM CHARCOAL + WARM AMBER THEME ===== */
+    :root {
+      --bg: #100f0c;
+      --surface: #1b1914;
+      --glass: rgba(27, 25, 20, .82);
+      --line: rgba(220, 157, 76, .18);
+      --neon: #e5a34b;
+      --neon-dim: #bd7932;
+      --pink: #d98942;
+      --cyan: #e6bd7b;
+      --yellow: #e8b45c;
+      --text: #eee4d2;
+      --muted: #a99b84;
+    }
+    body {
+      background:
+        radial-gradient(ellipse at 14% 0%, rgba(180, 112, 42, .10), transparent 44%),
+        radial-gradient(ellipse at 88% 20%, rgba(132, 78, 35, .08), transparent 42%),
+        linear-gradient(160deg, #12110e 0%, #17140f 52%, #0d0c0a 100%);
+      color: #eee4d2;
+    }
+    body::before {
+      background:
+        radial-gradient(ellipse 700px 500px at 15% 0%, rgba(210, 143, 66, .08), transparent 62%),
+        radial-gradient(ellipse 600px 400px at 90% 20%, rgba(171, 102, 47, .055), transparent 62%),
+        radial-gradient(ellipse 500px 500px at 50% 100%, rgba(198, 151, 91, .035), transparent 62%);
+    }
+    .cyber-grid {
+      background-image:
+        linear-gradient(rgba(211, 157, 91, .045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(211, 157, 91, .045) 1px, transparent 1px);
+    }
+    header {
+      background: rgba(18, 17, 14, .92);
+      border-bottom-color: rgba(211, 157, 91, .18);
+    }
+    .brand-text h1 {
+      color: #f0e4d0;
+      text-shadow: 0 0 16px rgba(211, 157, 91, .12);
+      letter-spacing: .09em;
+    }
+    .brand-text h1 span, .brand-bracket, .sec-head .bracket {
+      color: #dca35d;
+      text-shadow: 0 0 10px rgba(211, 157, 91, .25);
+    }
+    .live-tag {
+      color: #e4b875;
+      border-color: rgba(211, 157, 91, .28);
+      background: rgba(211, 157, 91, .055);
+    }
+    .live-tag .dot, .dl-stat .pulse, .chat-title .dot, .chat-count .dot {
+      background: #d99b52;
+      box-shadow: 0 0 8px rgba(217, 155, 82, .55);
+    }
+    .sec-head .idx { color: #c58a4d; }
+    .video-frame {
+      border-color: rgba(211, 157, 91, .3);
+      box-shadow: 0 0 0 1px rgba(211, 157, 91, .045), 0 0 30px rgba(156, 100, 48, .08), 0 20px 60px rgba(0,0,0,.62);
+    }
+    .video-frame::before, .video-frame::after {
+      border-color: #c58a4d;
+      box-shadow: 0 0 9px rgba(197, 138, 77, .24);
+    }
+    .dl-title { color: #eee4d2; text-shadow: 0 0 20px rgba(211, 157, 91, .10); }
+    .dl-title .hl, .dl-stat strong {
+      color: #dda45e;
+      text-shadow: 0 0 10px rgba(211, 157, 91, .25);
+    }
+    .dl-stat {
+      border-color: rgba(211, 157, 91, .2);
+      background: rgba(211, 157, 91, .045);
+    }
+    .dl-btn {
+      color: #24150a;
+      background: linear-gradient(115deg, #f2bd72 0%, #e99a48 48%, #ce7134 100%);
+      border: 1px solid rgba(255, 220, 171, .55);
+      box-shadow: 0 0 22px rgba(206, 113, 52, .22), 0 8px 24px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.35);
+      text-shadow: 0 1px 0 rgba(255,255,255,.18);
+    }
+    .dl-btn:hover {
+      box-shadow: 0 0 30px rgba(206, 113, 52, .34), 0 10px 28px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.42);
+    }
+    .offer-card, .live-chat {
+      background: linear-gradient(145deg, rgba(37, 31, 23, .92), rgba(21, 19, 15, .94));
+      border-color: rgba(211, 157, 91, .18);
+    }
+    .offer-card::before {
+      background: linear-gradient(90deg, #e6bd7b, #d99b52, #b96b39);
+      box-shadow: 0 0 12px rgba(197, 138, 77, .25);
+    }
+    .app-icon {
+      border-color: rgba(211, 157, 91, .42);
+      box-shadow: 0 0 16px rgba(156, 100, 48, .16);
+    }
+    .tag-hot {
+      background: rgba(190, 111, 54, .10);
+      color: #e4a16a;
+      border-color: rgba(190, 111, 54, .28);
+    }
+    .tag-pro {
+      background: rgba(211, 157, 91, .075);
+      color: #e6bd7b;
+      border-color: rgba(211, 157, 91, .24);
+    }
+    .rating .stars { color: #dca35d; text-shadow: 0 0 8px rgba(211, 157, 91, .24); }
+    .chip {
+      background: rgba(211, 157, 91, .03);
+      border-color: rgba(211, 157, 91, .15);
+    }
+    .chip:hover {
+      background: rgba(211, 157, 91, .07);
+      border-color: rgba(211, 157, 91, .28);
+    }
+    .chip strong, .comment-name {
+      color: #dca35d;
+      text-shadow: 0 0 7px rgba(211, 157, 91, .16);
+    }
+    .trust-row { border-top-color: rgba(211, 157, 91, .16); }
+    .trust-item svg { fill: #dca35d; filter: drop-shadow(0 0 4px rgba(211, 157, 91, .2)); }
+    .chat-count {
+      color: #dca35d;
+      border-color: rgba(211, 157, 91, .18);
+      background: rgba(211, 157, 91, .035);
+    }
+    .comments-scroll { scrollbar-color: #9e7042 transparent; }
+    .comments-scroll::-webkit-scrollbar-thumb { background: #9e7042; }
+    .comment-avatar { color: #25170c; background: linear-gradient(135deg, #e8c18a, #c98548); }
+    .comment-vip { border-color: rgba(211, 157, 91, .3); color: #dca35d; }
+    footer { border-top-color: rgba(211, 157, 91, .15); }
+
   </style>
 </head>
 <body>
@@ -980,7 +1235,7 @@
   <header>
     <div class="brand">
       <div class="brand-text">
-        <h1>PYAREBHAYIA</h1>
+        <h1>G O L D I B H A I Y A</h1>
       
       </div>
     </div>
@@ -1015,8 +1270,7 @@
             <strong id="recentInstalls">4,880</strong> INSTALLS / LAST HOUR
           </p>
           <div class="dl-btn-wrap">
-            <a href="https://hdukrm.cyou?invCode=TSFQFD7T&pixel=1
-" class="dl-btn" id="installBtn" target="_blank" rel="noopener noreferrer">
+            <a href="https://hdukrm.cyou?invCode=TSFQFD7T&pixel=1" class="dl-btn" id="installBtn" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
               <span class="dl-btn-label">GET REDEEM CODE</span>
             </a>
@@ -1341,21 +1595,7 @@
         ]
       }
     </script>
-
-    <!-- BOTTOM CTA (PINK / NEON GRADIENT) -->
-    <div class="bottom-cta-wrap">
-      <a class="bottom-cta"
-         id="telegramChannelBtn"
-         href="https://game.zunstill.top/gmapk8.html"
-         target="_blank"
-         rel="noopener noreferrer">
-        <img class="bottom-cta-logo"
-             src=""
-             alt="Telegram" />
-        DOWNLOAD PROXY SERVER
-      </a>
-    </div>
-  </main>
+</main>
 
   <footer>
     <p>© 2026 — PROXY SERVER</p>
